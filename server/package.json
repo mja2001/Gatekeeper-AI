@@ -1,0 +1,20 @@
+{
+  "name": "gatekeeper-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quickstart": "tsx quickstart.ts",
+    "start": "tsx index.ts",
+    "dev": "PORT=3001 tsx watch index.ts"
+  },
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.49.0",
+    "express": "^5.3.0",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.7.5",
+    "typescript": "^7.1.2"
+  }
+}
